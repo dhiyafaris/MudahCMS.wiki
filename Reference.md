@@ -7,12 +7,14 @@
 | Picture upload | 5 MB each, 20 at a time |
 | Picture types | JPG, PNG, WebP, GIF |
 | Sections on a page | 50 |
+| Items in one section, such as cards or questions | 24 |
 | Saved versions per item | 20 |
 | Social links | 20 |
 | Post summary | 600 characters |
 | Category name | 80 characters |
 | Alt text | 255 characters |
 | Products in one order | 50 different ones, 99 of each |
+| Unpaid orders from one visitor | 10 in two hours |
 | Highest price | 999,999.99 |
 | Saved backups | 7 daily, 10 manual, 3 from before a restore |
 | Backup file to restore | 200 MB |
@@ -29,6 +31,7 @@
 | --- | --- |
 | Sign-in blocked after 5 wrong passwords | 15 minutes |
 | Sign-in blocked after 5 wrong 2FA codes | 10 minutes |
+| Password boxes inside the admin locked after 5 wrong passwords | 15 minutes |
 | Update button after a full backup | 30 minutes |
 | Unpaid order is cancelled | 48 hours, can be changed |
 | Order with a payment being checked | Three times as long |
@@ -84,7 +87,7 @@ Run these from the site folder.
 | `--no-demo` | Leaves out sample content |
 | `--force` | Runs setup again. Read the warning below. |
 
-> `--force` replaces your home page with a starter layout, switches to the starter theme, and overwrites the site title, tagline, contact email, WhatsApp number, search details and currency. Version history can't bring the home page back. Your other pages, posts, products and orders stay. Back up first, and don't use it to fix a login. Use `cms:reset-password` for that.
+> `--force` replaces your home page with a starter layout, switches to the starter theme, and overwrites the site title, tagline, WhatsApp number, search details and currency. Version history can't bring the home page back. Your other pages, posts, products and orders stay. Back up first, and don't use it to fix a login. Use `cms:reset-password` for that.
 
 **`cms:make-theme`**: `--name="Display name"` and `--from=starter`
 

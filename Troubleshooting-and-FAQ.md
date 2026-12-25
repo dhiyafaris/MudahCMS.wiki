@@ -28,7 +28,7 @@ Try these first. They fix most problems.
 | "Too many failed attempts" | Wait 15 minutes |
 | `/admin` says not found | The sign-in address was changed. Ask your Super Admin. |
 | "This page timed out" | The page was open too long. Go back, copy what you typed, then refresh and try again. |
-| No **Forgot password?** link | The site's email is off. Turn it on in [settings](Settings-and-Alerts#email). |
+| No **Forgot password?** link | The site's email is off, or its address isn't set in `.env`. **Site Settings** shows the line to add. See [email](Settings-and-Alerts#email). |
 
 ## Content
 
@@ -38,13 +38,13 @@ See the three steps at the top. If you use Cloudflare or another cache, clear th
 
 ### "Someone else saved this while you had it open"
 
-Another person saved the same page or post after you opened it. Yours isn't saved yet. Click save again to replace theirs, or copy your text and reload to see their version. See [When two people edit the same page](Dashboard-and-Saving#when-two-people-edit-the-same-page).
+Another person saved the same thing after you opened it. Yours isn't saved yet. Click save again to replace theirs, or copy your text and reload to see their version. See [When two people edit the same page](Dashboard-and-Saving#when-two-people-edit-the-same-page).
 
 ### The Page Builder says I've been signed out
 
 Keep the page open, because your changes are still on it. Sign in again in a new tab, come back and save.
 
-### My new home page doesn't show for visitors
+### My new page or home page doesn't show for visitors
 
 It's still a draft. Open it in the Page Builder, tick **Live** and save.
 
@@ -99,6 +99,10 @@ Send a test from [notifications](Settings-and-Alerts), and check that **New Shop
 ### A theme or add-on was refused
 
 The message says which file and why. See [AI Studio](AI-Studio#if-its-refused).
+
+### An add-on disappeared after updating to 1.1.8
+
+Version 1.1.8 checks add-ons more strictly, and one that breaks a rule doesn't load. The three built-in ones aren't affected. Ask whoever made it to follow the [rules for templates](Make-a-Theme-or-Add-on#rules), then upload it again.
 
 ### "Not every file could be saved, so nothing was installed"
 

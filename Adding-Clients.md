@@ -8,7 +8,7 @@ Give clients their own account. Don't share yours: a Client / Editor account can
 2. Type their name and email.
 3. Set **Role** to **Client / Editor**.
 4. Type a password twice. It needs at least 8 characters, with letters and numbers.
-5. Leave **Account Active (can sign in)** ticked and click **Create**.
+5. Leave **Account Active (can sign in)** ticked and click **Create**. For a Super Admin account, type your own password as well.
 
 ![Adding a user](images/en/user-form.jpg)
 
@@ -84,7 +84,7 @@ In the same place, type your studio's name in **Client Panel Brand Name (White-L
 
 | To do this | Go to |
 | --- | --- |
-| Set a new password for them | **Users**, **Edit**, type a new password |
+| Set a new password for them | **Users**, **Edit**, type a new password, and yours in **Your Own Password** |
 | Help someone who lost their phone | **Users**, **Edit**, **Reset 2FA** |
 | Stop someone signing in | **Users**, **Edit**, untick **Account Active (can sign in)** |
 | Remove an account | **Users**, **Delete** |

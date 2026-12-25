@@ -9,7 +9,7 @@ Klien boleh mengubah lima kumpulan pertama. Yang lain untuk Super Admin.
 | Kumpulan | Isinya |
 | --- | --- |
 | **Maklumat Umum** | Tajuk, slogan, zon waktu, logo, nota footer |
-| **Hubungi & WhatsApp** | Telefon, WhatsApp, emel, alamat |
+| **Hubungi & WhatsApp** | Telefon, WhatsApp, emel, alamat. Pelawat nampak semua ini. |
 | **Pautan Media Sosial** | Sehingga 20. Platform dikenali daripada alamatnya. |
 | **Metadata SEO Asas** | Tajuk dan penerangan untuk halaman yang tiada tajuk sendiri |
 | **Tetapan E-Commerce Basic & Checkout** | Mata wang, cara bayaran, stok. Lihat [Bina kedai online](BM-Kedai-Online#2-tetapkan-bayaran). |
@@ -22,7 +22,7 @@ Taip nombor WhatsApp dengan kod negara tanpa tanda tambah atau jarak: `601234567
 
 ## Pilih apa yang mahu dimaklumkan
 
-Di bawah **Notifikasi (Emel & Bot Telegram)**, tandakan **Mesej Borang Hubungi baharu**, **Pesanan Kedai baharu**, atau kedua-duanya. Mesej dan pesanan sentiasa disimpan di laman, walaupun notifikasi gagal dihantar.
+Di bawah **Notifikasi (Emel & Bot Telegram)**, tandakan yang anda mahu: **Mesej Borang Hubungi baharu**, **Pesanan Kedai baharu** dan **Versi baharu Mudah CMS**. Mesej dan pesanan sentiasa disimpan di laman, walaupun notifikasi gagal dihantar.
 
 ![Tetapan notifikasi](images/ms/settings-notifications.jpg)
 
@@ -33,7 +33,7 @@ Emel bukan untuk notifikasi sahaja. **Lupa kata laluan?**, resit pelanggan dan k
 ### Cara mudah
 
 1. Tetapkan **Kaedah Penghantaran Emel** kepada **cPanel Auto Mail (Tanpa Tetapan SMTP)**.
-2. Dalam **Emel Penerima**, taip siapa yang menerima notifikasi. Asingkan dengan koma jika lebih daripada satu. Jika kosong, emel hubungan di atas digunakan.
+2. Dalam **Emel Penerima**, taip siapa yang menerima notifikasi. Asingkan dengan koma jika lebih daripada satu. Jika kosong, emel hubungan di atas digunakan. Apabila menyerahkan laman kepada klien, tukar kepada alamat klien.
 3. Klik **Simpan Perubahan**.
 4. Klik **Hantar Emel Ujian**, dan semak folder spam juga.
 
@@ -64,12 +64,15 @@ Skrin **Email Deliverability** dalam cPanel menunjukkan sama ada rekod SPF dan D
 Notifikasi Telegram percuma dan sampai dalam beberapa saat.
 
 1. Dalam Telegram, buka chat dengan **@BotFather** dan hantar `/newbot`. Jawab soalannya, kemudian salin token yang diberi.
-2. Buka bot baharu anda dan hantar `/start`. Bot itu tidak boleh menghantar mesej kepada anda sebelum itu.
-3. Buka chat dengan **@userinfobot** untuk mendapatkan ID chat anda, iaitu satu nombor.
-4. Dalam Mudah CMS, tandakan **Aktifkan notifikasi Bot Telegram** dan tampal kedua-duanya.
-5. Klik **Simpan Perubahan**, kemudian **Hantar Ujian Telegram**.
+2. Dalam Mudah CMS, tampal token di **Token Bot Telegram** dan klik **Sambung Telegram**.
+3. Klik butang yang muncul untuk membuka bot anda, kemudian tekan **Start**. Jika Telegram berada di peranti lain, hantar mesej pendek yang dipaparkan pada halaman itu kepada bot anda.
+4. Kembali ke halaman tadi. Ia akan memaparkan **Sudah bersambung dan disimpan**, dan bot anda menghantar mesej pertamanya.
 
-Untuk memaklumkan satu pasukan, masukkan bot ke dalam group dan guna ID group itu, yang bermula dengan `-100`. Jika begitu, jangan guna Telegram untuk kod log masuk, kerana semua ahli group akan nampak.
+Bot ini hanya menghantar notifikasi. Ia tidak membalas mesej anda, dan itu perkara biasa.
+
+Untuk memaklumkan satu pasukan, masukkan bot ke dalam group dan hantar mesej pendek daripada langkah 3 dalam group itu. Jika begitu, jangan guna Telegram untuk kod log masuk, kerana semua ahli group akan nampak.
+
+Jika sambungan tidak berjaya, buka **Masukkan Chat ID sendiri**, taip ID itu, simpan, kemudian klik **Hantar Ujian Telegram**. Langkah ini untuk v1.1.8 dan ke atas. Pada versi lama, masukkan token dan Chat ID sendiri; bot seperti **@userinfobot** boleh memberitahu Chat ID anda.
 
 Jaga token bot seperti kata laluan. Jika bocor, hantar `/revoke` kepada @BotFather dan tampal token baharu.
 
@@ -83,5 +86,6 @@ Kata laluan emel dan token bot disimpan secara disulitkan dan tidak dipaparkan l
 | --- | --- |
 | Tiada apa yang sampai | Simpan dahulu. Ujian menggunakan tetapan yang sudah disimpan. |
 | Sambungan gagal | Semak hos dan port. Sesetengah hosting menyekat pelayan mel luar, jadi guna peti mel cPanel sendiri. |
+| Emel berhenti selepas kemas kini ke 1.1.8 | Dengan **TLS**, pelayan mel mesti menyokong penyulitan. Jika tidak, pilih **SSL** dengan port 465. |
 | Log masuk gagal | Guna alamat emel penuh, dan taip semula kata laluan |
-| Telegram kata chat tidak dijumpai | Hantar `/start` kepada bot anda, kemudian semak ID |
+| Bot anda belum boleh menghantar mesej ke chat | Klik **Sambung Telegram**, buka bot anda dan tekan **Start** |

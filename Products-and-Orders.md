@@ -28,7 +28,7 @@ This only happens for products with a stock quantity.
 - Placing an order takes the items out of stock straight away.
 - When the count reaches the **Low stock at** number, the product is marked **Low Stock** and you get an alert, if alerts are on.
 - At zero it shows **Out of Stock** and can't be ordered.
-- Cancelling an order puts the items back. Reopening it takes them out again.
+- Cancelling an order puts the items back. Reopening it takes them out again, or as many as are left.
 
 When you restock a product that has run out, type the new number and save. It goes back on sale by itself. A product you marked **Out of Stock** yourself while it still had stock stays that way until you change it.
 
@@ -93,3 +93,4 @@ A notice in the admin area tells you when customers can't order. It means no pay
 
 - 50 different products per order, and 99 of each
 - 5 orders a minute and 20 an hour from the same connection, to stop spam
+- 10 unpaid orders in two hours from the same visitor

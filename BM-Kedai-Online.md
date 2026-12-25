@@ -40,7 +40,7 @@ Membuang tanda pada kedua-dua kotak tidak menutup kedai selagi nombor WhatsApp m
 
 Muatkan susunan **E-Commerce Basic (Kedai Online)** dalam [Pembina Halaman](BM-Pembina-Halaman), atau tambah seksyen **Kedai Produk** pada mana-mana halaman. Tandakan **Papar Penapis Kategori** jika anda menjual beberapa jenis barang.
 
-Susunan ini menambah empat produk contoh jika anda belum ada produk. Produk itu terus kelihatan kepada pelawat, jadi tambah produk sendiri dahulu atau padam yang contoh.
+Susunan ini menambah empat produk contoh jika anda belum ada produk. Produk itu ditambah apabila anda menyimpan halaman sebagai **Aktif**, dan pelawat boleh melihatnya, jadi tambah produk sendiri dahulu atau padam yang contoh.
 
 Seksyen ini memaparkan 60 produk pada satu masa. Jika ada lebih, pelanggan klik **Muat lagi**.
 

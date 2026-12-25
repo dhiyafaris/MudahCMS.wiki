@@ -64,7 +64,7 @@ Set yang ringkas ialah Utama, Tentang Kami, Servis dan Hubungi. Tambah satu hala
 - Isi tajuk dan penerangan SEO dalam tab **Halaman**. Ia juga dipaparkan apabila pautan dikongsi.
 - Semak paparan **Telefon** dalam pembina. Kebanyakan klik iklan datang dari telefon.
 
-Laman bisnes biasa pun boleh ada landing page. Buat halaman baharu, muatkan susunan landing page, dan keluarkan daripada menu melalui skrin **Halaman**.
+Laman bisnes biasa pun boleh ada landing page. Buat halaman baharu, muatkan susunan landing page, tandakan **Aktif** dan simpan. Kemudian keluarkan daripada menu melalui skrin **Halaman**.
 
 ## Tema mana?
 

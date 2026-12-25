@@ -13,7 +13,7 @@ Every time you save a page, post or design from its edit screen, Mudah CMS keeps
 
 The current version is saved first, so you can undo a restore the same way.
 
-The old status comes back too, so check whether the item is **Published** or **Draft** afterwards. A page's address and the boxes that hide its header and footer aren't restored.
+The old status comes back too, so check whether the item is **Published** or **Draft** afterwards. The boxes that hide a page's header and footer come back as well, but its address doesn't.
 
 ## If two people edit the same page
 

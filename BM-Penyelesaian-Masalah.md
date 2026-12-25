@@ -28,7 +28,7 @@ Cuba ini dahulu. Kebanyakan masalah selesai di sini.
 | "Terlalu banyak cubaan gagal" | Tunggu 15 minit |
 | `/admin` tidak dijumpai | Alamat log masuk sudah ditukar. Tanya Super Admin anda. |
 | "Halaman ini telah tamat masa" | Halaman dibuka terlalu lama. Kembali, salin apa yang anda taip, kemudian muat semula dan cuba lagi. |
-| Tiada pautan **Lupa kata laluan?** | Emel laman belum hidup. Hidupkan dalam [tetapan](BM-Tetapan-dan-Notifikasi#emel). |
+| Tiada pautan **Lupa kata laluan?** | Emel laman belum hidup, atau alamat laman belum ditetapkan dalam `.env`. **Tetapan Laman** menunjukkan baris yang perlu ditambah. Lihat [emel](BM-Tetapan-dan-Notifikasi#emel). |
 
 ## Kandungan
 
@@ -38,7 +38,7 @@ Lihat tiga langkah di atas. Jika anda menggunakan Cloudflare atau cache lain, ko
 
 ### "Orang lain telah menyimpan kandungan ini semasa anda membukanya"
 
-Orang lain menyimpan halaman atau artikel yang sama selepas anda membukanya. Versi anda belum disimpan. Klik simpan sekali lagi untuk menggantikan versi mereka, atau salin teks anda dan muat semula untuk melihat versi mereka. Lihat [Apabila dua orang menyunting halaman yang sama](BM-Papan-Pemuka#apabila-dua-orang-menyunting-halaman-yang-sama).
+Orang lain menyimpan perkara yang sama selepas anda membukanya. Versi anda belum disimpan. Klik simpan sekali lagi untuk menggantikan versi mereka, atau salin teks anda dan muat semula untuk melihat versi mereka. Lihat [Apabila dua orang menyunting halaman yang sama](BM-Papan-Pemuka#apabila-dua-orang-menyunting-halaman-yang-sama).
 
 ### Pembina Halaman kata saya telah dilog keluar
 
@@ -99,6 +99,10 @@ Hantar ujian dari [notifikasi](BM-Tetapan-dan-Notifikasi), dan pastikan **Pesana
 ### Tema atau add-on ditolak
 
 Mesej ralat menyebut fail mana dan sebabnya. Lihat [Studio AI](BM-Studio-AI#jika-ditolak).
+
+### Add-on hilang selepas kemas kini ke 1.1.8
+
+Versi 1.1.8 menyemak add-on dengan lebih ketat, dan add-on yang melanggar peraturan tidak dimuatkan. Tiga add-on terbina tidak terjejas. Minta pembuatnya mengikut [peraturan templat](BM-Bina-Tema-atau-Add-on#peraturan), kemudian muat naik semula.
 
 ### "Tidak semua fail dapat disimpan, jadi tiada apa-apa yang dipasang"
 

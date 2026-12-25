@@ -14,7 +14,7 @@ Inilah halaman yang anda pautkan dari profil Instagram atau TikTok: foto anda, s
 1. Buka **Pembina Halaman Visual**. Untuk halaman tambahan, klik **Halaman Baru** dan namakannya.
 2. Dalam tab **Halaman**, di bawah **Blueprint Permulaan**, klik **Link-in-Bio (Ala Linktree)**.
 3. Klik seksyen **Profil**. Tambah foto, nama dan bio satu baris.
-4. Klik **Simpan Perubahan**.
+4. Tandakan **Aktif**, kemudian klik **Simpan Perubahan**.
 
 Susunan ini menyembunyikan header dan footer laman. Anda boleh memaparkannya semula dengan dua kotak dalam tab **Halaman**.
 

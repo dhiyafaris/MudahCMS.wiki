@@ -8,7 +8,7 @@ Pembina Halaman memaparkan halaman sebenar semasa anda menyuntingnya. Satu halam
 
 **Bar atas**
 - Nama halaman. Klik untuk bertukar ke halaman lain.
-- **Halaman Baru** membuat halaman dan menerbitkannya.
+- **Halaman Baru** membuat halaman. Ia bermula sebagai draf, jadi tandakan **Aktif** dan simpan apabila sudah siap.
 - **Desktop**, **Tablet** dan **Telefon** memaparkan halaman pada saiz berbeza.
 - **Lihat** membuka halaman sebenar dalam tab baharu.
 - Dua anak panah untuk buat asal dan buat semula.
@@ -30,7 +30,7 @@ Pembina Halaman memaparkan halaman sebenar semasa anda menyuntingnya. Satu halam
 
 ![Tetapan seksyen](images/ms/builder-section.jpg)
 
-Butang di atas medan digunakan untuk mengalih, menyalin atau memadam seksyen. Satu halaman boleh ada sehingga 50 seksyen.
+Butang di atas medan digunakan untuk mengalih, menyalin atau memadam seksyen. Satu halaman boleh ada sehingga 50 seksyen, dan satu seksyen sehingga 24 item.
 
 Jika tersilap, guna buat asal sebelum menyimpan. Selepas menyimpan, pergi ke [Sejarah versi](BM-Sejarah-Versi).
 
@@ -60,7 +60,7 @@ Buka tab **Halaman** dan lihat di bawah **Blueprint Permulaan**.
 
 Susunan ini menggantikan semua yang ada pada halaman. Anda akan ditanya dahulu, dan boleh membatalkannya selagi belum menyimpan.
 
-Apabila Super Admin memuatkan susunan, contoh produk, foto, pautan atau artikel mungkin ditambah jika anda belum ada. Pelawat terus boleh melihatnya, dan buat asal tidak membuangnya, jadi padam yang tidak diperlukan. Selepas buat asal, semak dua kotak yang menyembunyikan header dan footer.
+Super Admin mungkin turut mendapat contoh produk, foto, pautan atau artikel jika belum ada. Contoh itu ditambah apabila halaman disimpan sebagai **Aktif**, bukan sebelum itu, jadi padam yang tidak diperlukan selepasnya. Selepas buat asal, semak dua kotak yang menyembunyikan header dan footer.
 
 ## Semua seksyen
 

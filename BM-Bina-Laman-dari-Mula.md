@@ -57,7 +57,7 @@ Semak tanda **Aktif** walaupun biasanya sudah ditandakan. Selagi halaman itu dra
 
 ## Langkah 6: Tambah halaman lain
 
-Kebanyakan laman perlukan halaman Tentang Kami dan Hubungi. Jika anda memasang dengan kandungan contoh, laman bisnes, landing page atau blog sudah ada kedua-duanya, jadi sunting sahaja. Untuk halaman lain, klik **Halaman Baru** dalam pembina, taip tajuk dan bina dengan cara yang sama. Halaman baharu terus masuk ke menu.
+Kebanyakan laman perlukan halaman Tentang Kami dan Hubungi. Jika anda memasang dengan kandungan contoh, laman bisnes, landing page atau blog sudah ada kedua-duanya, jadi sunting sahaja. Untuk halaman lain, klik **Halaman Baru** dalam pembina, taip tajuk dan bina dengan cara yang sama. Halaman baharu bermula sebagai draf. Tandakan **Aktif** dan simpan, dan ia turut muncul dalam menu.
 
 Untuk menukar susunan menu, lihat [Halaman dan menu](BM-Halaman-dan-Menu).
 

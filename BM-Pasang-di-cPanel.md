@@ -12,7 +12,7 @@ Anda perlukan akaun cPanel dan domain yang sudah dihalakan ke hosting itu. Pangk
 ## 2. Muat turun fail yang betul
 
 1. Pergi ke [Releases](https://github.com/dhiyafaris/MudahCMS/releases).
-2. Pada versi paling baharu, muat turun `mudah-cms-1.1.7.zip` (nombornya berubah mengikut versi).
+2. Pada versi paling baharu, muat turun `mudah-cms-1.1.8.zip` (nombornya berubah mengikut versi).
 
 > Jangan guna butang hijau **Code** di GitHub. Fail itu tidak lengkap dan laman tidak akan berfungsi.
 
@@ -34,7 +34,7 @@ Buka domain anda dalam pelayar. Borang pemasangan akan muncul sendiri.
 
 1. Pilih Bahasa Melayu atau English.
 2. **1. Pilih Konsep Laman Web Anda**: pilih yang paling hampir. Pilihan ini menentukan seksyen permulaan di laman utama. Semuanya boleh diubah kemudian.
-3. **2. Maklumat Asas Laman Web**: taip nama laman. Pastikan **Alamat Laman Web** ialah domain sebenar anda, kerana emel dan pautan menggunakannya. Masukkan nombor WhatsApp dengan kod negara tanpa tanda tambah, contohnya `60123456789`.
+3. **2. Maklumat Asas Laman Web**: taip nama laman. Pastikan **Alamat Laman Web** ialah domain sebenar anda, kerana emel dan pautan menggunakannya. Masukkan nombor WhatsApp dengan kod negara tanpa tanda tambah, contohnya `60123456789`. **E-mel Perhubungan** dipaparkan kepada pelawat, jadi biarkan kosong jika tidak mahu ada emel di laman.
 4. **3. Akaun Super Admin**: taip nama, emel dan kata laluan. Kata laluan perlu sekurang-kurangnya 8 aksara, ada huruf dan nombor.
 5. Biarkan **Muatkan kandungan contoh supaya laman web terus kelihatan kemas** ditandakan jika anda mahu contoh untuk disunting. Buang tanda jika mahu mula kosong.
 6. Klik **Selesaikan Pemasangan & Lancarkan Web**.

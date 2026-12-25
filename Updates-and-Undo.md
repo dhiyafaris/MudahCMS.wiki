@@ -8,7 +8,7 @@ Your content, images, settings, and your own themes and add-ons are kept.
 
 For sites on version 1.1.4 or newer.
 
-1. Open **System & Backup**. **Software updates** says when there's a new version. The site only checks when you open this page, so look in once a month. You can also click **Check now**.
+1. Open **System & Backup**. **Software updates** says when there's a new version. The site also checks about once a day by itself and shows a notice on the dashboard. If alerts are set up, you get one message for each new version. You can also click **Check now**.
 2. Click **See what's new** to read about it.
 3. **Step 1: Download a full backup.** Type your password and click **Download full backup**. Save the file on your computer.
 4. **Step 2: Update.** Within 30 minutes, tick **I have saved the full backup on my computer.**, type your password again and click the update button.
@@ -63,6 +63,8 @@ Use this if the update screen says one-click isn't possible on your server, or i
 8. If you renamed a theme in step 2 and it was live, activate it again in **Theme Studio** and set its colours again.
 
 Undo isn't available for updates done by hand. Use your backup.
+
+If a full backup or a one-click update stops with an error on version 1.1.7 or older, your host may have switched off some PHP functions. Update by hand once. From version 1.1.8, one-click updates work on those hosts too.
 
 ## Coming from 1.1.2 or older
 

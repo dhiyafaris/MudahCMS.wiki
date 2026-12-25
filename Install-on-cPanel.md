@@ -12,7 +12,7 @@ You need a cPanel login and a domain that already points to the hosting. You won
 ## 2. Download the right file
 
 1. Go to [Releases](https://github.com/dhiyafaris/MudahCMS/releases).
-2. Under the newest version, download `mudah-cms-1.1.7.zip` (the number changes with each version).
+2. Under the newest version, download `mudah-cms-1.1.8.zip` (the number changes with each version).
 
 > Don't use the green **Code** button on GitHub. That download is missing files the site needs to run.
 
@@ -34,7 +34,7 @@ Open your domain in the browser. The setup form appears by itself.
 
 1. Choose English or Bahasa Melayu.
 2. **1. Choose Your Website Concept**: pick the closest match. This decides which sections your home page starts with. You can change everything later.
-3. **2. Website Details**: type the website name. Check that **Website Address** is your real domain, because emails and links use it. Add a WhatsApp number with the country code and no plus sign, for example `60123456789`.
+3. **2. Website Details**: type the website name. Check that **Website Address** is your real domain, because emails and links use it. Add a WhatsApp number with the country code and no plus sign, for example `60123456789`. **Contact Email** is shown to visitors, so leave it blank if you don't want one on the site.
 4. **3. Super Admin Account**: type your name, email and a password. The password needs at least 8 characters, with letters and numbers.
 5. Leave **Load sample starter content so my website looks ready immediately** ticked if you'd like example content to edit. Untick it to start empty.
 6. Click **Complete Setup & Launch Website**.

@@ -64,7 +64,7 @@ A simple set is Home, About, Services and Contact. Add a page for each main serv
 - Fill in the SEO title and description in the **Page** tab. They also show when the link is shared.
 - Check it on **Mobile** in the builder. Most ad clicks come from phones.
 
-You can have a landing page on a normal business site as well. Make a new page, load the landing layout, and take it out of the menu from the **Pages** screen.
+You can have a landing page on a normal business site as well. Make a new page, load the landing layout, tick **Live** and save. Then take it out of the menu from the **Pages** screen.
 
 ## Which theme?
 

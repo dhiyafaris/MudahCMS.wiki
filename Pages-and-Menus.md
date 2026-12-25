@@ -6,7 +6,7 @@ Pages hold content that stays much the same, such as About, Services or Contact.
 
 ## Two ways to make a page
 
-**In the Page Builder.** Click **Visual Page Builder**, then **New Page**. Type a title and the page is made and published straight away, with a link in the menu. Best for pages with pictures, columns and buttons.
+**In the Page Builder.** Click **Visual Page Builder**, then **New Page**. Type a title and the page is made as a draft. Tick **Live** and save when it's ready, and visitors see it along with its link in the menu. Best for pages with pictures, columns and buttons.
 
 **As a plain page.** Open **Pages** and click **Add New Page**. You get a title and one big text box, like a document. Best for a privacy policy or terms.
 
@@ -27,7 +27,7 @@ You can open a plain page in the builder later by clicking **Visual Builder** be
 
 ![The page form](images/en/page-form.jpg)
 
-> A new page is set to **Published** from the start. Change it to **Draft** if you aren't ready to show it.
+> A new plain page is set to **Published** from the start. Change it to **Draft** if you aren't ready to show it.
 
 Some addresses are taken by the system, such as `shop`, `gallery`, `links`, `news` and `login`. If you type one, it's refused. If you title a page Shop, its address becomes `/shop-page`. You can choose another in its settings.
 

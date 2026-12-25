@@ -14,7 +14,7 @@ This is the page you link from an Instagram or TikTok profile: your photo, a sho
 1. Open **Visual Page Builder**. For an extra page, click **New Page** and name it.
 2. In the **Page** tab, under **Starter Blueprints**, click **Link-in-Bio Page**.
 3. Click the **Profile** section. Add your photo, name and a one-line bio.
-4. Click **Save Changes**.
+4. Tick **Live**, then click **Save Changes**.
 
 This layout hides the website header and footer. You can bring them back with the two tick boxes in the **Page** tab.
 

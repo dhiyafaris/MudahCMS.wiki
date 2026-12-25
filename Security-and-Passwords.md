@@ -9,7 +9,7 @@
 
 ## Change your password
 
-Open **My Account**, type your current password, then the new one twice. It needs at least 8 characters, with letters and numbers, and common passwords are refused. Your other devices are signed out.
+Open **My Account**, type your current password, then the new one twice. It needs at least 8 characters, with letters and numbers, and common passwords are refused. Your other devices are signed out, and AI tools you connected need a new token.
 
 ## Two-factor sign-in (2FA)
 
@@ -52,13 +52,13 @@ The old address then shows "not found". Tell your clients about the new one. If 
 
 ## Wrong passwords
 
-After 5 wrong tries, sign-in is blocked for 15 minutes. With **Send Email / Telegram alert on brute-force login lockout** ticked, an alert goes to the addresses set for [alerts](Settings-and-Alerts). After 5 wrong 2FA codes, the wait is 10 minutes.
+After 5 wrong tries, sign-in is blocked for 15 minutes. With **Send Email / Telegram alert on brute-force login lockout** ticked, an alert goes to the addresses set for [alerts](Settings-and-Alerts). After 5 wrong 2FA codes, the wait is 10 minutes. Typing your password wrong 5 times inside the admin area locks those password boxes for 15 minutes.
 
 If your site is behind Cloudflare, add `TRUSTED_PROXIES=cloudflare` to the `.env` file. Without it, all visitors can look like one person, and one attacker can lock everybody out.
 
 ## See where you're signed in
 
-**My Account** lists your **Active Browser Sessions**. Sign out one device, or use **Log Out All Other Devices**. Do this if you lose a phone or laptop.
+**My Account** lists your **Active Browser Sessions**. Sign out one device, or use **Log Out All Other Devices**. Do this if you lose a phone or laptop. **Log Out All Other Devices** also cancels your AI access tokens.
 
 ## Security log
 
@@ -73,7 +73,7 @@ If payment details change and you don't know why, check the bank account number 
 ## Locked out
 
 **Forgot your password**
-- Click **Forgot password?** on the sign-in page, if it's there.
+- Click **Forgot password?** on the sign-in page, if it's there. It needs site email, and the site's own address in `.env`.
 - Or ask another Super Admin to set a new one under **Users**.
 - Or use the terminal: `php artisan cms:reset-password you@example.com`
 

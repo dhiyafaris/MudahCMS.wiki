@@ -58,12 +58,12 @@ If you try to leave a page with unsaved changes, you'll be asked first.
 
 ### When two people edit the same page
 
-If someone else saved the page or post while you had it open, Mudah CMS doesn't replace their work without asking.
+If someone else saved the page, post, product, design or settings while you had it open, Mudah CMS doesn't replace their work without asking.
 
-- On the page and post forms, a message appears and what you typed stays on the screen. Click save again to replace their version, or reload the page to see it.
+- On the forms, a message appears and what you typed stays on the screen. Click save again to replace their version, or reload the page to see it.
 - In the Page Builder, you're asked whether to replace it.
 
-Either way, the replaced version is kept in [Version history](Version-History). Products and settings don't have this check, so agree on who changes those.
+For pages, posts and designs, the replaced version is kept in [Version history](Version-History). Products and settings have no history, so look at the other person's version before you replace it.
 
 ## Editing from the website itself
 

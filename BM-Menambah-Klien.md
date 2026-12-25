@@ -8,7 +8,7 @@ Beri klien akaun mereka sendiri. Jangan kongsi akaun anda: akaun Klien / Editor 
 2. Taip nama dan emel mereka.
 3. Tetapkan **Peranan** kepada **Klien / Editor**.
 4. Taip kata laluan dua kali. Sekurang-kurangnya 8 aksara, ada huruf dan nombor.
-5. Biarkan **Akaun Aktif (boleh log masuk)** ditandakan dan klik **Cipta**.
+5. Biarkan **Akaun Aktif (boleh log masuk)** ditandakan dan klik **Cipta**. Untuk akaun Super Admin, taip juga kata laluan anda sendiri.
 
 ![Menambah pengguna](images/ms/user-form.jpg)
 
@@ -84,7 +84,7 @@ Setujui secara bertulis:
 
 | Untuk | Pergi ke |
 | --- | --- |
-| Menetapkan kata laluan baharu untuk mereka | **Pengguna**, **Sunting**, taip kata laluan baharu |
+| Menetapkan kata laluan baharu untuk mereka | **Pengguna**, **Sunting**, taip kata laluan baharu, dan kata laluan anda dalam **Kata Laluan Anda Sendiri** |
 | Membantu orang yang kehilangan telefon | **Pengguna**, **Sunting**, **Tetap Semula 2FA** |
 | Menghalang seseorang daripada log masuk | **Pengguna**, **Sunting**, buang tanda **Akaun Aktif (boleh log masuk)** |
 | Membuang akaun | **Pengguna**, **Padam** |

@@ -157,12 +157,12 @@ Tools such as Claude Desktop or Cursor can read your theme rules and send design
 2. In **Only these themes (optional)**, list the theme folders it may change. This is safer than leaving it blank.
 3. Choose when it expires. 90 days is the normal choice.
 4. Leave **Allow publishing and editing the live theme** unticked, unless the tool really should change the live site.
-5. Click **Generate API Token** and copy it. It's shown once.
+5. Type your password, click **Generate API Token** and copy it. It's shown once.
 6. Click **Copy MCP JSON** and paste it into your tool's MCP settings.
 
 The tool can then list themes, read the rules and save a theme. It can publish only if you allowed it. It can't read your posts, orders or messages.
 
-If a token leaks or you stop using it, click **Revoke**. It stops working immediately.
+If a token leaks or you stop using it, click **Revoke**. It stops working immediately. Changing your password cancels your tokens too.
 
 ### For developers
 

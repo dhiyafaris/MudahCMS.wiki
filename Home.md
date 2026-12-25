@@ -4,7 +4,7 @@
 
 Mudah CMS is a free, open-source system for building and running websites. You install it on ordinary cPanel hosting, build pages by clicking and dragging, and give your client a simpler login so they can update their own site.
 
-This guide covers version 1.1.7. Button and menu names are written in **bold**, exactly as they appear on screen.
+This guide covers version 1.1.8. Button and menu names are written in **bold**, exactly as they appear on screen.
 
 ![A finished home page](images/en/site-home.jpg)
 

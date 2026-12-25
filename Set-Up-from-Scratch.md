@@ -57,7 +57,7 @@ Check the **Live** tick even though it's usually on already. While the page is a
 
 ## Step 6: Add the other pages
 
-Most sites need an About page and a Contact page. If you installed with sample content, a business site, landing page or blog already has both, so just edit them. For any other page, click **New Page** in the builder, type a title and build it the same way. New pages go into the menu straight away.
+Most sites need an About page and a Contact page. If you installed with sample content, a business site, landing page or blog already has both, so just edit them. For any other page, click **New Page** in the builder, type a title and build it the same way. A new page starts as a draft. Tick **Live** and save, and it appears in the menu too.
 
 To change the menu order, see [Pages and menus](Pages-and-Menus).
 

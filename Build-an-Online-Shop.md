@@ -40,7 +40,7 @@ Unticking both boxes doesn't close the shop while a WhatsApp number is saved. To
 
 Either load the **Basic E-Commerce Shop** layout in the [Page Builder](Page-Builder), or add a **Products Shop** section to any page. Tick **Show Category Filters** if you sell several kinds of things.
 
-The layout adds four sample products if you don't have any yet. They're visible straight away, so add your own first or delete the samples.
+The layout adds four sample products if you don't have any yet. They're added when you save the page as **Live**, and visitors can see them, so add your own first or delete the samples.
 
 The section shows 60 products at a time. If you have more, customers click **Load more**.
 

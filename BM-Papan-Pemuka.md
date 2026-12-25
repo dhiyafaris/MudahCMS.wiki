@@ -58,12 +58,12 @@ Jika anda cuba keluar dari halaman dengan perubahan yang belum disimpan, anda ak
 
 ### Apabila dua orang menyunting halaman yang sama
 
-Jika orang lain menyimpan halaman atau artikel itu semasa anda membukanya, Mudah CMS tidak menggantikan kerja mereka tanpa bertanya.
+Jika orang lain menyimpan halaman, artikel, produk, reka bentuk atau tetapan itu semasa anda membukanya, Mudah CMS tidak menggantikan kerja mereka tanpa bertanya.
 
-- Pada borang halaman dan artikel, satu mesej muncul dan apa yang anda taip kekal di skrin. Klik simpan sekali lagi untuk menggantikan versi mereka, atau muat semula halaman untuk melihatnya.
+- Pada borang, satu mesej muncul dan apa yang anda taip kekal di skrin. Klik simpan sekali lagi untuk menggantikan versi mereka, atau muat semula halaman untuk melihatnya.
 - Dalam Pembina Halaman, anda ditanya sama ada mahu menggantikannya.
 
-Versi yang diganti tetap disimpan dalam [Sejarah versi](BM-Sejarah-Versi). Produk dan tetapan tiada semakan ini, jadi tetapkan siapa yang mengubahnya.
+Bagi halaman, artikel dan reka bentuk, versi yang diganti tetap disimpan dalam [Sejarah versi](BM-Sejarah-Versi). Produk dan tetapan tiada sejarah versi, jadi lihat versi orang itu dahulu sebelum menggantikannya.
 
 ## Menyunting dari laman web
 

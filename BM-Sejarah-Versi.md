@@ -13,7 +13,7 @@ Setiap kali anda menyimpan halaman, artikel atau reka bentuk dari skrin suntingn
 
 Versi semasa disimpan dahulu, jadi pemulihan juga boleh dibatalkan dengan cara yang sama.
 
-Status lama turut kembali, jadi semak sama ada item itu **Diterbitkan** atau **Draf** selepasnya. Alamat halaman dan kotak yang menyembunyikan header dan footer tidak dipulihkan.
+Status lama turut kembali, jadi semak sama ada item itu **Diterbitkan** atau **Draf** selepasnya. Kotak yang menyembunyikan header dan footer halaman turut kembali, tetapi alamat halaman tidak.
 
 ## Jika dua orang menyunting halaman yang sama
 

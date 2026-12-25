@@ -127,7 +127,7 @@ Pastikan anda sudah menyimpan. Kemudian muat semula halaman, atau buka dalam tet
 
 ### Tertulis orang lain telah menyimpan halaman ini
 
-Anda dan seorang lagi mengubah halaman atau artikel yang sama. Jika versi anda yang patut digunakan, simpan sekali lagi dan pilih untuk menggantikan versi mereka. Jika tidak pasti, tanya mereka dahulu. Versi mereka disimpan dalam **Sejarah Versi**.
+Anda dan seorang lagi mengubah perkara yang sama. Jika versi anda yang patut digunakan, simpan sekali lagi dan pilih untuk menggantikan versi mereka. Jika tidak pasti, tanya mereka dahulu. Bagi halaman, artikel dan reka bentuk, versi mereka disimpan dalam **Sejarah Versi**.
 
 ### Tertulis saya telah dilog keluar
 

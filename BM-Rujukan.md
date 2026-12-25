@@ -7,12 +7,14 @@
 | Muat naik gambar | 5 MB setiap satu, 20 sekali gus |
 | Jenis gambar | JPG, PNG, WebP, GIF |
 | Seksyen pada satu halaman | 50 |
+| Item dalam satu seksyen, seperti kad atau soalan | 24 |
 | Versi yang disimpan bagi setiap item | 20 |
 | Pautan sosial | 20 |
 | Ringkasan artikel | 600 aksara |
 | Nama kategori | 80 aksara |
 | Teks alt | 255 aksara |
 | Produk dalam satu pesanan | 50 jenis, 99 unit setiap satu |
+| Pesanan belum dibayar daripada seorang pelawat | 10 dalam dua jam |
 | Harga tertinggi | 999,999.99 |
 | Sandaran tersimpan | 7 harian, 10 manual, 3 sebelum pemulihan |
 | Fail sandaran untuk dipulihkan | 200 MB |
@@ -29,6 +31,7 @@
 | --- | --- |
 | Log masuk disekat selepas 5 kata laluan salah | 15 minit |
 | Log masuk disekat selepas 5 kod 2FA salah | 10 minit |
+| Kotak kata laluan di dalam panel admin dikunci selepas 5 kata laluan salah | 15 minit |
 | Butang kemas kini selepas sandaran penuh | 30 minit |
 | Pesanan belum dibayar dibatalkan | 48 jam, boleh diubah |
 | Pesanan yang bayarannya sedang disemak | Tiga kali lebih lama |
@@ -84,7 +87,7 @@ Jalankan dari folder laman.
 | `--no-demo` | Tanpa kandungan contoh |
 | `--force` | Memasang semula. Baca amaran di bawah. |
 
-> `--force` menggantikan laman utama dengan susunan permulaan, bertukar kepada tema starter, dan menimpa tajuk laman, slogan, emel hubungan, nombor WhatsApp, maklumat carian dan mata wang. Sejarah versi tidak boleh mengembalikan laman utama itu. Halaman lain, artikel, produk dan pesanan kekal. Buat sandaran dahulu, dan jangan guna untuk membetulkan masalah log masuk. Untuk itu, guna `cms:reset-password`.
+> `--force` menggantikan laman utama dengan susunan permulaan, bertukar kepada tema starter, dan menimpa tajuk laman, slogan, nombor WhatsApp, maklumat carian dan mata wang. Sejarah versi tidak boleh mengembalikan laman utama itu. Halaman lain, artikel, produk dan pesanan kekal. Buat sandaran dahulu, dan jangan guna untuk membetulkan masalah log masuk. Untuk itu, guna `cms:reset-password`.
 
 - `cms:make-theme`: `--name="Nama paparan"` dan `--from=starter`
 - `cms:make-addon`: `--name="Nama paparan"` dan `--slot=shortcode`

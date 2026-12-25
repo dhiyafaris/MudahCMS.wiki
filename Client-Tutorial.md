@@ -127,7 +127,7 @@ Check that you saved. Then refresh the page, or open it in a private window.
 
 ### It says someone else saved this page
 
-You and another person were changing the same page or post. If yours should win, save again and choose to replace theirs. If you aren't sure, ask them first. Their version is kept in **Version History**.
+You and another person were changing the same thing. If yours should win, save again and choose to replace theirs. If you aren't sure, ask them first. For pages, posts and design, their version is kept in **Version History**.
 
 ### It says I've been signed out
 

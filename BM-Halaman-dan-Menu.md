@@ -6,7 +6,7 @@ Halaman menyimpan kandungan yang jarang berubah, seperti Tentang Kami, Servis at
 
 ## Dua cara membuat halaman
 
-**Dalam Pembina Halaman.** Klik **Pembina Halaman Visual**, kemudian **Halaman Baru**. Taip tajuk, dan halaman terus dibuat dan diterbitkan, dengan pautan dalam menu. Sesuai untuk halaman yang ada gambar, lajur dan butang.
+**Dalam Pembina Halaman.** Klik **Pembina Halaman Visual**, kemudian **Halaman Baru**. Taip tajuk, dan halaman dibuat sebagai draf. Tandakan **Aktif** dan simpan apabila sudah siap, dan pelawat akan nampak halaman itu serta pautannya dalam menu. Sesuai untuk halaman yang ada gambar, lajur dan butang.
 
 **Sebagai halaman biasa.** Buka **Halaman** dan klik **Tambah Halaman Baru**. Anda dapat satu tajuk dan satu kotak teks besar, seperti dokumen. Sesuai untuk dasar privasi atau terma.
 

@@ -4,7 +4,7 @@
 
 Mudah CMS ialah sistem percuma dan sumber terbuka untuk membina serta mengurus laman web. Anda pasang di hosting cPanel biasa, bina halaman dengan klik dan heret, kemudian beri klien akaun yang lebih ringkas supaya mereka boleh kemas kini laman sendiri.
 
-Panduan ini untuk versi 1.1.7. Nama butang dan menu ditulis dengan huruf **tebal**, sama seperti yang tertera pada skrin apabila admin menggunakan Bahasa Melayu.
+Panduan ini untuk versi 1.1.8. Nama butang dan menu ditulis dengan huruf **tebal**, sama seperti yang tertera pada skrin apabila admin menggunakan Bahasa Melayu.
 
 ![Laman utama yang sudah siap](images/ms/site-home.jpg)
 

@@ -9,7 +9,7 @@
 
 ## Tukar kata laluan
 
-Buka **Akaun Saya**, taip kata laluan semasa, kemudian kata laluan baharu dua kali. Sekurang-kurangnya 8 aksara, ada huruf dan nombor, dan kata laluan yang terlalu biasa ditolak. Peranti anda yang lain akan dilog keluar.
+Buka **Akaun Saya**, taip kata laluan semasa, kemudian kata laluan baharu dua kali. Sekurang-kurangnya 8 aksara, ada huruf dan nombor, dan kata laluan yang terlalu biasa ditolak. Peranti anda yang lain akan dilog keluar, dan alat AI yang disambung memerlukan token baharu.
 
 ## Pengesahan dua faktor (2FA)
 
@@ -52,13 +52,13 @@ Alamat lama kemudian memaparkan "tidak dijumpai". Beritahu klien anda alamat yan
 
 ## Kata laluan salah
 
-Selepas 5 cubaan salah, log masuk disekat selama 15 minit. Jika **Hantar amaran Emel / Telegram apabila berlaku sekatan brute-force** ditandakan, amaran dihantar ke alamat yang ditetapkan untuk [notifikasi](BM-Tetapan-dan-Notifikasi). Selepas 5 kod 2FA salah, tempoh menunggu ialah 10 minit.
+Selepas 5 cubaan salah, log masuk disekat selama 15 minit. Jika **Hantar amaran Emel / Telegram apabila berlaku sekatan brute-force** ditandakan, amaran dihantar ke alamat yang ditetapkan untuk [notifikasi](BM-Tetapan-dan-Notifikasi). Selepas 5 kod 2FA salah, tempoh menunggu ialah 10 minit. Jika kata laluan salah 5 kali di dalam panel admin, kotak kata laluan itu dikunci selama 15 minit.
 
 Jika laman anda menggunakan Cloudflare, tambah `TRUSTED_PROXIES=cloudflare` dalam fail `.env`. Tanpanya, semua pelawat boleh kelihatan seperti seorang, dan satu penyerang boleh menyebabkan semua orang disekat.
 
 ## Lihat di mana anda log masuk
 
-**Akaun Saya** menyenaraikan **Sesi Pelayar Aktif**. Log keluar satu peranti, atau guna **Log Keluar Semua Peranti Lain**. Buat ini jika telefon atau laptop hilang.
+**Akaun Saya** menyenaraikan **Sesi Pelayar Aktif**. Log keluar satu peranti, atau guna **Log Keluar Semua Peranti Lain**. Buat ini jika telefon atau laptop hilang. **Log Keluar Semua Peranti Lain** juga membatalkan token AI anda.
 
 ## Log keselamatan
 
@@ -73,7 +73,7 @@ Jika maklumat bayaran berubah tanpa anda tahu sebabnya, semak nombor akaun bank 
 ## Tidak boleh masuk
 
 Lupa kata laluan:
-- Klik **Lupa kata laluan?** pada halaman log masuk, jika ada.
+- Klik **Lupa kata laluan?** pada halaman log masuk, jika ada. Ia memerlukan emel laman, dan alamat laman sendiri dalam `.env`.
 - Atau minta Super Admin lain menetapkan yang baharu di **Pengguna**.
 - Atau guna terminal: `php artisan cms:reset-password anda@example.com`
 

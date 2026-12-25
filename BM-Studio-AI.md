@@ -157,12 +157,12 @@ Alat seperti Claude Desktop atau Cursor boleh membaca peraturan tema dan menghan
 2. Dalam **Tema ini sahaja (pilihan)**, senaraikan folder tema yang boleh diubah. Ini lebih selamat daripada membiarkannya kosong.
 3. Pilih bila ia tamat. 90 hari ialah pilihan biasa.
 4. Jangan tandakan **Benarkan penerbitan dan suntingan tema yang sedang aktif**, kecuali alat itu memang perlu mengubah laman sebenar.
-5. Klik **Jana Token API** dan salin. Token dipaparkan sekali sahaja.
+5. Taip kata laluan anda, klik **Jana Token API** dan salin. Token dipaparkan sekali sahaja.
 6. Klik **Salin JSON MCP** dan tampal dalam tetapan MCP alat anda.
 
 Alat itu kemudian boleh menyenaraikan tema, membaca peraturan dan menyimpan tema. Ia hanya boleh menerbitkan jika anda membenarkannya. Ia tidak boleh membaca artikel, pesanan atau mesej anda.
 
-Jika token bocor atau tidak digunakan lagi, klik **Batal**. Token terus tidak berfungsi.
+Jika token bocor atau tidak digunakan lagi, klik **Batal**. Token terus tidak berfungsi. Menukar kata laluan juga membatalkan token anda.
 
 ### Untuk pembangun
 

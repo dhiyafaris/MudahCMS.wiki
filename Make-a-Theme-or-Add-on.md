@@ -231,6 +231,7 @@ For the complete list, send a request to `/api/ai/v1/theme-spec` with a [token](
 - **No PHP.** Files with PHP are refused.
 - **No `onclick` or similar in templates.** The browser blocks it. Put your code in a file under `assets/js`.
 - **No scripts from other websites.** Save a copy in `assets/js`.
+- **In add-ons, keep `{{ values }}` in text or inside an attribute's quotes,** as in `href="{{ site.whatsapp_url }}"`. They can't be part of a tag or attribute name, and `{{{ raw }}}` values can't go inside a tag.
 - **Don't type your own site's addresses.** Use `routes.home`, `routes.news` and the `url` values, so links work in a subfolder and after someone renames the blog.
 - **Set text and background colours together,** so add-ons stay readable on a dark theme.
 

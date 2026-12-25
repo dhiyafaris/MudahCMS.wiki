@@ -8,7 +8,7 @@ Kandungan, gambar, tetapan, serta tema dan add-on anda sendiri dikekalkan.
 
 Untuk laman versi 1.1.4 atau lebih baharu.
 
-1. Buka **Sistem & Sandaran**. **Kemas kini perisian** memberitahu jika ada versi baharu. Laman hanya menyemak apabila anda membuka halaman ini, jadi jenguk sebulan sekali. Anda juga boleh klik **Semak sekarang**.
+1. Buka **Sistem & Sandaran**. **Kemas kini perisian** memberitahu jika ada versi baharu. Laman juga menyemak sendiri kira-kira sekali sehari dan memaparkan notis pada papan pemuka. Jika notifikasi sudah ditetapkan, anda menerima satu mesej bagi setiap versi baharu. Anda juga boleh klik **Semak sekarang**.
 2. Klik **Lihat apa yang baharu** untuk membacanya.
 3. **Langkah 1: Muat turun sandaran penuh.** Taip kata laluan dan klik **Muat turun sandaran penuh**. Simpan fail itu di komputer.
 4. **Langkah 2: Kemas kini.** Dalam masa 30 minit, tandakan **Saya telah menyimpan sandaran penuh di komputer saya.**, taip kata laluan sekali lagi dan klik butang kemas kini.
@@ -63,6 +63,8 @@ Guna cara ini jika skrin kemas kini mengatakan satu klik tidak boleh digunakan d
 8. Jika tema yang ditukar nama dalam langkah 2 sedang aktif sebelum itu, aktifkannya semula dalam **Studio Tema** dan tetapkan semula warnanya.
 
 Kemas kini manual tidak boleh diundur dengan butang. Guna sandaran anda.
+
+Jika sandaran penuh atau kemas kini satu klik terhenti dengan ralat pada versi 1.1.7 atau lebih lama, hos anda mungkin telah menutup beberapa fungsi PHP. Kemas kini secara manual sekali. Mulai versi 1.1.8, kemas kini satu klik turut berfungsi pada hos seperti itu.
 
 ## Dari versi 1.1.2 atau lebih lama
 

@@ -8,7 +8,7 @@ The Page Builder shows your real page while you edit it. A page is a stack of se
 
 **Top bar**
 - The page name. Click it to switch to another page.
-- **New Page** makes a page and publishes it.
+- **New Page** makes a page. It starts as a draft, so tick **Live** and save when it's ready.
 - **Desktop**, **Tablet** and **Mobile** show the page at different sizes.
 - **View** opens the real page in a new tab.
 - The two arrows undo and redo.
@@ -30,7 +30,7 @@ The Page Builder shows your real page while you edit it. A page is a stack of se
 
 ![A section's settings](images/en/builder-section.jpg)
 
-The buttons above the fields move, copy or delete the section. A page can hold up to 50 sections.
+The buttons above the fields move, copy or delete the section. A page can hold up to 50 sections, and a section up to 24 items.
 
 If you make a mistake, use undo before you save. After saving, go to [Version history](Version-History).
 
@@ -60,7 +60,7 @@ Open the **Page** tab and look under **Starter Blueprints**.
 
 A layout replaces everything on the page. You'll be asked first, and you can undo it until you save.
 
-When a Super Admin loads one, sample products, photos, links or posts may be added if you have none. Visitors can see them straight away, and undo doesn't remove them, so delete the ones you don't want. After an undo, check the two boxes that hide the header and footer.
+A Super Admin may also get sample products, photos, links or posts if there are none. They're added when you save the page as **Live**, not before, so delete the ones you don't want afterwards. After an undo, check the two boxes that hide the header and footer.
 
 ## Every section
 

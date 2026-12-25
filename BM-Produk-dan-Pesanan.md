@@ -28,7 +28,7 @@ Ini hanya untuk produk yang ada kuantiti stok.
 - Apabila pesanan dibuat, barang terus ditolak daripada stok.
 - Apabila bilangan mencapai nombor **Stok rendah pada**, produk ditanda **Stok Terhad** dan anda dimaklumkan, jika notifikasi hidup.
 - Pada sifar, produk memaparkan **Habis Stok** dan tidak boleh ditempah.
-- Membatalkan pesanan memulangkan barang ke stok. Membukanya semula akan menolaknya sekali lagi.
+- Membatalkan pesanan memulangkan barang ke stok. Membukanya semula akan menolaknya sekali lagi, atau sebanyak yang masih ada.
 
 Apabila menambah stok produk yang sudah habis, taip bilangan baharu dan simpan. Produk itu boleh ditempah semula. Produk yang anda sendiri tandakan **Habis Stok** semasa stoknya masih ada kekal begitu sehingga anda mengubahnya.
 
@@ -93,3 +93,4 @@ Satu notis dalam panel admin memberitahu apabila pelanggan tidak boleh menempah.
 
 - 50 produk berbeza bagi setiap pesanan, dan 99 unit setiap satu
 - 5 pesanan seminit dan 20 sejam dari sambungan yang sama, untuk menghalang spam
+- 10 pesanan belum dibayar dalam masa dua jam daripada pelawat yang sama

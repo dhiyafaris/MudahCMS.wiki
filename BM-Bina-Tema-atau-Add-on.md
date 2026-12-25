@@ -233,6 +233,7 @@ Untuk senarai penuh, hantar permintaan ke `/api/ai/v1/theme-spec` dengan [token]
 - Jangan guna PHP. Fail yang ada PHP ditolak.
 - Jangan guna `onclick` dan yang seumpamanya dalam templat, kerana pelayar menyekatnya. Letak kod anda dalam fail di `assets/js`.
 - Jangan guna skrip dari laman lain. Simpan salinannya dalam `assets/js`.
+- Dalam add-on, letak `{{ nilai }}` dalam teks atau di dalam tanda petikan atribut sahaja, seperti `href="{{ site.whatsapp_url }}"`. Nilai tidak boleh menjadi sebahagian nama tag atau nama atribut, dan nilai `{{{ mentah }}}` tidak boleh berada di dalam tag.
 - Jangan taip alamat laman anda sendiri. Guna `routes.home`, `routes.news` dan nilai `url`, supaya pautan berfungsi dalam subfolder dan selepas nama blog ditukar.
 - Tetapkan warna teks dan latar bersama-sama, supaya add-on masih boleh dibaca pada tema gelap.
 
